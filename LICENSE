@@ -1,0 +1,67 @@
+COFFEE — FREEWARE LICENSE
+
+Copyright (c) 2026 clixmods. All rights reserved.
+
+Coffee (the "Software") is free to download and to use, but it is not open
+source. The Software, its source code, its design, its name and its logo
+belong to clixmods (the "Author"). By installing or using the Software you
+accept this license.
+
+1. WHAT YOU MAY DO
+   The Author grants you a free, personal, non-exclusive, non-transferable and
+   revocable license to download the Software from its official page
+   (https://github.com/clixmods/coffee-releases), install it on the computers
+   you use, and use it, including for your own work.
+
+2. WHAT YOU MAY NOT DO
+   Unless the Author agrees in writing, you may not:
+   a) copy, share or redistribute the Software or its installer, in whole or
+      in part, anywhere other than by linking to the official page;
+   b) sell, rent, lend, sublicense or otherwise make money from the Software;
+   c) modify the Software, translate it, or create works derived from it;
+   d) decompile, disassemble or reverse engineer the Software, or extract its
+      source code, except where the law allows it despite this restriction;
+   e) remove or change any notice of copyright or ownership;
+   f) use the name "Coffee" or its logo for another product or service.
+
+3. OWNERSHIP
+   The Software is licensed, not sold. The Author keeps all rights, title and
+   interest in the Software, including all intellectual property rights. Any
+   right not expressly granted here is reserved.
+
+4. NO CONTRIBUTIONS
+   The source code is not public and the Author does not accept contributions
+   to it. Bug reports and suggestions are welcome; if you send any, you agree
+   that the Author may use them freely, without any obligation to you.
+
+5. THIRD-PARTY COMPONENTS
+   The Software includes components owned by others (for example Electron,
+   xterm.js, Ionicons and Simple Icons). They remain under their own licenses,
+   listed in THIRD_PARTY_NOTICES.md. Nothing in this license restricts your
+   rights under those licenses.
+
+6. FUTURE VERSIONS
+   The Author may offer future versions, features or services of the Software
+   under different terms, including paid ones. This license covers the
+   versions published under it.
+
+7. TERMINATION
+   This license ends automatically if you break any of its terms. You must
+   then stop using the Software and delete every copy of it.
+
+8. NO WARRANTY
+   THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+   IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+   FITNESS FOR A PARTICULAR PURPOSE AND NON-INFRINGEMENT. THE SOFTWARE RUNS
+   COMMANDS AND SCRIPTS THAT YOU CONFIGURE, AND YOU ARE RESPONSIBLE FOR THEM.
+
+9. LIMITATION OF LIABILITY
+   TO THE EXTENT PERMITTED BY LAW, THE AUTHOR SHALL NOT BE LIABLE FOR ANY
+   CLAIM, DAMAGES, LOSS OF DATA OR OTHER LIABILITY ARISING FROM THE USE OF, OR
+   THE INABILITY TO USE, THE SOFTWARE.
+
+10. GOVERNING LAW
+   This license is governed by French law, without prejudice to the mandatory
+   rights you may have as a consumer where you live.
+
+Contact: https://github.com/clixmods
